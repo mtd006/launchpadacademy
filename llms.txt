@@ -1,0 +1,23 @@
+# LaunchPad Entrepreneurship Academy
+
+> Practical business training for new entrepreneurs, business owners, students and working professionals. Nine courses — Transport Business, Import Export, Goods Trading, Ecommerce / Online Shop, Dropshipping, Mobile App with Google Ads, Start Pvt Company, Online Legal Service, Online General Service — each includes a customized business system, live sessions, hands-on practical training, PPT learning material and post-training support (3–6 months). Fees: Rs. 25,000 – Rs. 50,000. Contact: Manoj Dhopat, +91 8976139932, dhopatmanoj@gmail.com.
+
+## LaunchPad Entrepreneurship Academy
+- [Home — Courses, Fees, Pathway & Contact](https://mtd006.github.io/launchpadacademy/): Overview of the academy, why choose us, learning pathway, full course list with codes, durations, fees and support terms, FAQ and contact details.
+- [Student Portal](https://mtd006.github.io/launchpadacademy/portal.html): Student portal — login to enrol, pick a course, receive your customized business system and start practical training.
+
+## Courses (code — name — duration — fee — support)
+- TM-001 — Transport Business — 15 days — Rs. 30,000 — 6 months support
+- IMPEXP-001 — Import Export — 15 days — Rs. 40,000 — 6 months support
+- GT-001 — Goods Trading — 10 days — Rs. 25,000 — 6 months support
+- Ecom-001 — Ecommerce / Online Shop — 15 days — Rs. 30,000 — 3 months support
+- DS-001 — Dropshipping — 15 days — Rs. 30,000 — 3 months support
+- MPGAD-001 — Mobile App with Google Ads — 15 days — Rs. 50,000 — support for first 10 apps
+- PVTCO-001 — Start Pvt Company — 15 days — Rs. 40,000 — 6 months support
+- OLS-001 — Online Legal Service — 15 days — Rs. 40,000 — 3 months support
+- OGS-001 — Online General Service — 15 days — Rs. 30,000 — 3 months support
+
+## Contact
+- Contact person: Manoj Dhopat
+- Phone / WhatsApp: +91 8976139932
+- Email: dhopatmanoj@gmail.com
