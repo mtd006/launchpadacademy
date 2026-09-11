@@ -17,6 +17,31 @@
 - OLS-001 — Online Legal Service — 15 days — Rs. 40,000 — 3 months support
 - OGS-001 — Online General Service — 15 days — Rs. 30,000 — 3 months support
 
+## Summary
+LaunchPad Entrepreneurship Academy provides practical entrepreneurship and business training in India, including Transport Business, Import Export, Goods Trading, Ecommerce, Dropshipping, Mobile App with Google Ads, Start Pvt Company, Online Legal Service, and Online General Service courses. The site also offers business support services such as business websites, Android mobile apps, professional business email, presentation kits, marketing videos, and bundled digital packages.
+
+## Business support services
+- BS-001 Business Website
+- BS-002 Professional Static Website with Mobile App
+- BS-003 Entire Business Suite
+- BS-004 Mobile App (App Only)
+- BS-005 Professional Business Email
+- BS-006 Business Website with Email
+- BS-007 Business Promotion Kit
+- BS-008 Business Marketing Video
+- BS-009 Total Business Package
+
+## Key search topics
+business training academy india, entrepreneurship courses india, business website service, static website for business, website with mobile app, professional business email, company profile design, business promotion kit, business marketing video, total business package
+
+## Main sections
+- Homepage: https://mtd006.github.io/launchpadacademy/
+- Courses: https://mtd006.github.io/launchpadacademy/#courses
+- Business support services: https://mtd006.github.io/launchpadacademy/#business-support
+- FAQ: https://mtd006.github.io/launchpadacademy/#faq
+- Brochure: https://mtd006.github.io/launchpadacademy/#brochure
+
+
 ## Contact
 - Contact person: Manoj Dhopat
 - Phone / WhatsApp: +91 8976139932
